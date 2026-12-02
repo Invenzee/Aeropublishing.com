@@ -8,6 +8,7 @@ import AuthorsShowcaseSection from '@/components/AuthorsShowcaseSection';
 import PromoSection from '@/components/PromoSection';
 import FAQSection from '@/components/FAQSection';
 import WhyAeroSection from '@/components/WhyAeroSection';
+import ServicePackages from '@/components/Pricing/ServicePackages';
 import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Book Marketing Services That Drive Sales – Aero Publishing",
@@ -129,6 +130,7 @@ export default function page() {
                     }
                 ]}
             />
+            <ServicePackages kind="marketing" />
             <FeatureSection
                 title={{
                     prefix: "Market Your",

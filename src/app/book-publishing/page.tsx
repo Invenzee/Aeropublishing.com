@@ -9,6 +9,7 @@ import PromoSection from '@/components/PromoSection';
 import FAQSection from '@/components/FAQSection';
 import HowWeWorkSection from '@/components/HowWeWorkSection';
 import WhyAeroSection from '@/components/WhyAeroSection';
+import ServicePackages from '@/components/Pricing/ServicePackages';
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -131,6 +132,7 @@ export default function page() {
                     }
                 ]}
             />
+            <ServicePackages kind="publishing" />
             <FeatureSection
                 title={{
                     prefix: "Publish Your",

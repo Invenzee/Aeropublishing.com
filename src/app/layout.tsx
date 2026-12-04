@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Syne, Poppins, Raleway } from "next/font/google";
 import localFont from "next/font/local";
 import { Suspense } from "react";
 import "./globals.css";
@@ -10,26 +9,6 @@ import SiteChrome from "@/components/SiteChrome";
 const ShadedLarsh = localFont({
   src: "../../public/fonts/shaded-larsh.ttf",
   variable: "--font-shaded-larsh",
-  display: "swap",
-});
-
-const syne = Syne({
-  variable: "--font-syne",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-  display: "swap",
-});
-
-const raleway = Raleway({
-  variable: "--font-raleway",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
@@ -82,6 +61,12 @@ export default function RootLayout({
   return (
     <html lang="en" className="overflow-x-clip">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Syne:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://connect.facebook.net" />
         <link rel="preconnect" href="https://static.zdassets.com" />
@@ -104,7 +89,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${syne.variable} ${poppins.variable} ${raleway.variable} ${ShadedLarsh.variable} antialiased overflow-x-clip`}
+        className={`${ShadedLarsh.variable} antialiased overflow-x-clip`}
       >
         <div className="w-full max-w-full">
           <SiteScripts />

@@ -11,6 +11,9 @@
   --brand-light: #F3F3F3;
   --brand-muted: #B7B7B7;
   --brand-accent: #36C0E7;
+  --font-syne: "Syne", ui-sans-serif, sans-serif;
+  --font-poppins: "Poppins", ui-sans-serif, sans-serif;
+  --font-raleway: "Raleway", ui-sans-serif, sans-serif;
 }
 
 @theme inline {

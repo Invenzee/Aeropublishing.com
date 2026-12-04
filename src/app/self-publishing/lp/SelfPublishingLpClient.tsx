@@ -2,26 +2,10 @@
 
 import { useCallback, useRef, useState, type CSSProperties } from "react";
 import Image from "next/image";
-import { Manrope, Source_Serif_4 } from "next/font/google";
 import { useSelfPubEffects } from "./useSelfPubEffects";
 import LeadForm from "./LeadForm";
 import PricingPopup from "./PricingPopup";
 import SelfPublishingLeadPopup from "./SelfPublishingLeadPopup";
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--sp-fh",
-  display: "swap",
-});
-
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--sp-fb",
-  display: "swap",
-});
 
 const TESTIMONIALS = [
   {
@@ -56,11 +40,13 @@ export default function SelfPublishingLpClient() {
   return (
     <div
       ref={rootRef}
-      className={`sp-lp sp-lp-root ${manrope.variable} ${sourceSerif.variable} ${manrope.className}`}
+      className="sp-lp sp-lp-root"
       style={
         {
-          ["--fh"]: "var(--sp-fh), system-ui, sans-serif",
-          ["--fb"]: "var(--sp-fb), Georgia, serif",
+          ["--sp-fh"]: '"Manrope", system-ui, sans-serif',
+          ["--sp-fb"]: '"Source Serif 4", Georgia, serif',
+          ["--fh"]: "var(--sp-fh)",
+          ["--fb"]: "var(--sp-fb)",
           fontFamily: "var(--fb)",
         } as CSSProperties
       }

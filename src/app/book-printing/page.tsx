@@ -68,7 +68,7 @@ export default function page() {
         <main className="min-h-screen bg-white pb-20">
             <HeroSection
                 title="Book Printing"
-                description="All-inclusive book printing solutions with copyright protection and a 7-day money-back guarantee. Print your book professionally—without the stress."
+                description="All-inclusive book printing solutions with copyright protection and a 7-day money-back guarantee. Print your book professionally - without the stress."
             />
             <FeatureSection
                 subtitle="Book Printing Made Effortless:"
@@ -77,8 +77,8 @@ export default function page() {
                     highlight: "Innovation",
                     suffix: "and Human Expertise"
                 }}
-                description="At Aero Publishing, we simplify the book printing process so you can focus on what matters—your story. Whether you’re printing your first book or scaling distribution for an existing title, our expert-led approach ensures professional quality, consistency, and reliability at every stage.
-                From print setup to final delivery, we combine modern printing technology with hands-on publishing support to produce books that meet industry standards and reader expectations—without hidden fees or lost rights."
+                description="At Aero Publishing, we simplify the book printing process so you can focus on what matters - your story. Whether you’re printing your first book or scaling distribution for an existing title, our expert-led approach ensures professional quality, consistency, and reliability at every stage.
+                From print setup to final delivery, we combine modern printing technology with hands-on publishing support to produce books that meet industry standards and reader expectations - without hidden fees or lost rights."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & ISBN Assistance",
@@ -91,7 +91,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Printing"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. Aero Publishing offers a clear, honest, and author-focused printing experience—keeping you informed, in control, and confident from start to finish.'
+                description='Publishing doesn’t need to be complicated. Aero Publishing offers a clear, honest, and author-focused printing experience - keeping you informed, in control, and confident from start to finish.'
                 features={features}
                 imageUrl='/book-printing-3.webp'
             />
@@ -104,7 +104,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Self-Publishing",
-                        description: "Our integrated publishing system handles everything—from print setup to distribution—eliminating the need for multiple vendors or costly third-party services."
+                        description: "Our integrated publishing system handles everything - from print setup to distribution - eliminating the need for multiple vendors or costly third-party services."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -116,7 +116,7 @@ export default function page() {
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
-                        description: "Our efficient workflows help bring your book to print quickly—often faster than traditional publishing timelines."
+                        description: "Our efficient workflows help bring your book to print quickly - often faster than traditional publishing timelines."
                     },
                     {
                         title: "Professional Quality, Backed by AI & Human Expertise",
@@ -133,7 +133,7 @@ export default function page() {
                     prefix: "Book Printing Your",
                     highlight: "Book"
                 }}
-                description="Take full control of your book’s production with Aero Publishing’s expert-managed printing services. We guide you through every step—from selecting print specifications to preparing final files—ensuring your book is polished, durable, and market-ready.
+                description="Take full control of your book’s production with Aero Publishing’s expert-managed printing services. We guide you through every step - from selecting print specifications to preparing final files - ensuring your book is polished, durable, and market-ready.
                 Whether you need short-run copies or scalable print solutions, our team ensures your book meets professional publishing standards while preserving your rights and creative vision."
                 imageSrc="/book-printing-2.webp"
                 isReversed={true}

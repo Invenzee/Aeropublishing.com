@@ -120,7 +120,7 @@ export default function TestimonialsSection({ showPortraits = true }: { showPort
                                 transition={{ duration: 0.4 }}
                             >
                                 <p className="text-sm font-poppins text-brand-gray leading-relaxed mb-4">
-                                Many great books never reach readers—not because the ideas aren’t powerful, but because the publishing process can be complex and overwhelming. Editing, formatting, design, and distribution often become barriers that stop authors before their work is ever seen.
+                                Many great books never reach readers - not because the ideas aren’t powerful, but because the publishing process can be complex and overwhelming. Editing, formatting, design, and distribution often become barriers that stop authors before their work is ever seen.
                                 </p>
                                 <p className="text-sm font-poppins text-brand-gray leading-relaxed">
                                 At Aero Publishing, we simplify the journey. From professional editing to wide distribution, we help authors transform their manuscripts into professionally published books that reach readers across the U.S. and beyond.

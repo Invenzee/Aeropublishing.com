@@ -102,7 +102,7 @@ export default function SelfPublishingLeadPopup({ blocked = false }: SelfPublish
             </div>
           </div>
           <p className="mt-auto text-sm leading-relaxed text-white/75">
-            An editor reads your pages and calls you with an honest next step — navy, not noise.
+            An editor reads your pages and calls you with an honest next step - navy, not noise.
           </p>
           <span
             className="mt-4 inline-flex w-fit rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wide text-white"

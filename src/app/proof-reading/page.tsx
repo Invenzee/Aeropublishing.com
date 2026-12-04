@@ -49,7 +49,7 @@ export default function page() {
         {
             icon: "/feature-icon-2.webp",
             title: "Sentence Clarity & Consistency Review",
-            description: "Our editors refine sentence flow, improve readability, and ensure consistency in tone, tense, and style — without altering your authorial voice."
+            description: "Our editors refine sentence flow, improve readability, and ensure consistency in tone, tense, and style - without altering your authorial voice."
         },
         {
             icon: "/feature-icon-3.webp",
@@ -77,8 +77,8 @@ export default function page() {
                     highlight: "Innovation",
                     suffix: "and Human Expertise"
                 }}
-                description="At Aero Publishing, we believe proofreading is more than correcting errors — it’s about refining your voice without changing it. Our expert proofreaders combine advanced editorial tools with meticulous human review to ensure your manuscript is clear, consistent, and publication-ready.
-                Whether you’re preparing your first book or finalizing your next release, we work line by line to eliminate grammar errors, punctuation issues, and formatting inconsistencies — while preserving your unique tone and intent.
+                description="At Aero Publishing, we believe proofreading is more than correcting errors - it’s about refining your voice without changing it. Our expert proofreaders combine advanced editorial tools with meticulous human review to ensure your manuscript is clear, consistent, and publication-ready.
+                Whether you’re preparing your first book or finalizing your next release, we work line by line to eliminate grammar errors, punctuation issues, and formatting inconsistencies - while preserving your unique tone and intent.
                 From final manuscript checks to quality assurance before print or digital distribution, Aero Publishing ensures your book meets professional publishing standards across all platforms."
                 features={[
                     "7-Day Money-Back Guarantee",
@@ -92,7 +92,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Proof Reading"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t have to feel overwhelming. Our proofreading services are designed to give authors clarity, control, and confidence — delivering professional results without unnecessary complexity.'
+                description='Publishing doesn’t have to feel overwhelming. Our proofreading services are designed to give authors clarity, control, and confidence - delivering professional results without unnecessary complexity.'
                 features={features}
                 imageUrl='/proof-reading-3.webp'
             />
@@ -105,15 +105,15 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "Our integrated publishing platform supports you beyond proofreading — connecting editing, formatting, cover design, and distribution into one smooth workflow."
+                        description: "Our integrated publishing platform supports you beyond proofreading - connecting editing, formatting, cover design, and distribution into one smooth workflow."
                     },
                     {
                         title: "Full Creative & Financial Control",
-                        description: "You remain in control of your content, timelines, and publishing decisions. No hidden fees, no royalty sharing — just transparent services built around your goals."
+                        description: "You remain in control of your content, timelines, and publishing decisions. No hidden fees, no royalty sharing - just transparent services built around your goals."
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Sales in Real Time",
-                        description: "Distribute your book through Amazon, Barnes & Noble, Apple Books, IngramSpark, and more — while retaining full earnings and visibility."
+                        description: "Distribute your book through Amazon, Barnes & Noble, Apple Books, IngramSpark, and more - while retaining full earnings and visibility."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
@@ -121,7 +121,7 @@ export default function page() {
                     },
                     {
                         title: "Professional Quality, Backed by AI & Human Expertise",
-                        description: "We combine smart proofreading tools with trained editorial professionals to catch what software alone can’t — context, clarity, and flow."
+                        description: "We combine smart proofreading tools with trained editorial professionals to catch what software alone can’t - context, clarity, and flow."
                     },
                     {
                         title: "Marketing and Distribution Support",
@@ -134,9 +134,9 @@ export default function page() {
                     prefix: "Proof Reading Your",
                     highlight: "Book"
                 }}
-                description="Your manuscript deserves a final review that leaves no room for doubt. Aero Publishing provides thorough proofreading that prepares your book for professional release — in print and digital formats.
+                description="Your manuscript deserves a final review that leaves no room for doubt. Aero Publishing provides thorough proofreading that prepares your book for professional release - in print and digital formats.
                 We review your manuscript with precision, correcting surface-level errors while ensuring consistency across chapters, headings, dialogue, and formatting. Our goal is simple: deliver a clean, credible, and polished book that readers trust.
-                With Aero Publishing, you’re supported by a dedicated team that understands both storytelling and publishing standards — guiding your book confidently to the finish line."
+                With Aero Publishing, you’re supported by a dedicated team that understands both storytelling and publishing standards - guiding your book confidently to the finish line."
                 imageSrc="/proof-reading-2.webp"
                 isReversed={true}
                 subtitle=""

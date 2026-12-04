@@ -15,7 +15,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Self-Publishing Services for Authors – Aero Publishing ",
   description:
-    "Get your book published in 72 hours with full-service self-publishing: formatting, ISBNs, Amazon & global distribution—all handled by Aero experts.",
+    "Get your book published in 72 hours with full-service self-publishing: formatting, ISBNs, Amazon & global distribution - all handled by Aero experts.",
 };
 
 const faqs = [
@@ -47,7 +47,7 @@ export default function page() {
         {
             icon: "/feature-icon-1.webp",
             title: "ISBN Registration & Copyright Assistance",
-            description: "We deliver industry-standard publishing services without cutting corners. From manuscript preparation to final release, every step is handled with precision, care, and attention to detail—so your book meets professional publishing standards in both print and digital formats."
+            description: "We deliver industry-standard publishing services without cutting corners. From manuscript preparation to final release, every step is handled with precision, care, and attention to detail - so your book meets professional publishing standards in both print and digital formats."
         },
         {
             icon: "/feature-icon-2.webp",
@@ -57,7 +57,7 @@ export default function page() {
         {
             icon: "/feature-icon-3.webp",
             title: "Cover Design Integration",
-            description: "You retain complete ownership of your work. Every creative decision remains yours, and you earn 100% of your royalties. Our role is to support, guide, and execute—not to take control of your intellectual property."
+            description: "You retain complete ownership of your work. Every creative decision remains yours, and you earn 100% of your royalties. Our role is to support, guide, and execute - not to take control of your intellectual property."
         },
         {
             icon: "/feature-icon-4.webp",
@@ -81,7 +81,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Take full control of your publishing journey with Aero Publishing’s all-in-one self-publishing solutions. Whether you’re launching your first book or expanding your catalog, our streamlined process combines modern publishing tools with personalized editorial and production support.
-                From manuscript submission to final release, our team ensures your book is professionally edited, designed, and prepared for market—without sacrificing creative control or royalties. You’ll have clear guidance, expert support, and a dedicated publishing team every step of the way.
+                From manuscript submission to final release, our team ensures your book is professionally edited, designed, and prepared for market - without sacrificing creative control or royalties. You’ll have clear guidance, expert support, and a dedicated publishing team every step of the way.
                 "
                 features={[
                     "7-Day Money Back Guarantee",
@@ -95,7 +95,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Publishing"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We provide a clear, honest, and author-focused publishing experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We provide a clear, honest, and author-focused publishing experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/publishing-3.webp'
             />
@@ -108,7 +108,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "Our publishing platform covers every stage of the process—editing, formatting, cover design, printing, distribution, and marketing—so you don’t need multiple vendors or complicated workflows."
+                        description: "Our publishing platform covers every stage of the process - editing, formatting, cover design, printing, distribution, and marketing - so you don’t need multiple vendors or complicated workflows."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -124,7 +124,7 @@ export default function page() {
                     },
                     {
                         title: "Professional Quality, Backed by Expertise",
-                        description: "Every book is handled by experienced publishing professionals who understand industry standards, reader expectations, and market trends—supported by modern publishing technology."
+                        description: "Every book is handled by experienced publishing professionals who understand industry standards, reader expectations, and market trends - supported by modern publishing technology."
                     },
                     {
                         title: "Marketing and Distribution Support",

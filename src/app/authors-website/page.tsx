@@ -51,7 +51,7 @@ export default function page() {
         {
             icon: "/feature-icon-2.webp",
             title: "Book Showcase & Landing Pages",
-            description: "Your books are highlighted through dedicated pages designed to inform, engage, and convert visitors—supporting launches, promotions, and long-term visibility."
+            description: "Your books are highlighted through dedicated pages designed to inform, engage, and convert visitors - supporting launches, promotions, and long-term visibility."
         },
         {
             icon: "/feature-icon-3.webp",
@@ -79,7 +79,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Take full control of your author brand with Aero Publishing’s professional author website solutions. Whether you’re launching your first book or expanding your publishing portfolio, we design websites that reflect your identity, showcase your work, and connect you with readers.
-                Our team combines modern website design with publishing and marketing expertise to deliver sites that are visually polished, easy to manage, and built for long-term growth—without taking control of your content or rights.
+                Our team combines modern website design with publishing and marketing expertise to deliver sites that are visually polished, easy to manage, and built for long-term growth - without taking control of your content or rights.
                 "
                 features={[
                     "7-Day Money-Back Guarantee",
@@ -93,7 +93,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Author Website Design"
                 boldTitle=' Services Include'
-                description="Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused website experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust."
+                description="Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused website experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust."
                 features={features}
                 imageUrl='/author-3.webp'
             />
@@ -110,11 +110,11 @@ export default function page() {
                     },
                     {
                         title: "Full Creative & Financial Control",
-                        description: "You control your content, branding, and messaging. Our role is to guide and build—not restrict—ensuring your website aligns with your goals and evolves as your career grows."
+                        description: "You control your content, branding, and messaging. Our role is to guide and build - not restrict - ensuring your website aligns with your goals and evolves as your career grows."
                     },
                     {
                         title: "Keep 100% of Your Royalties & Sales",
-                        description: "Your website works as an extension of your author brand, supporting direct sales, reader engagement, and platform links—while you retain full ownership and earnings."
+                        description: "Your website works as an extension of your author brand, supporting direct sales, reader engagement, and platform links - while you retain full ownership and earnings."
                     },
                     {
                         title: "Launch Faster with a Streamlined Process",
@@ -122,11 +122,11 @@ export default function page() {
                     },
                     {
                         title: "Professional Quality, Backed by Expertise",
-                        description: "Every site is built with industry best practices in design, usability, and SEO—supported by experienced professionals who understand author branding and reader behavior."
+                        description: "Every site is built with industry best practices in design, usability, and SEO - supported by experienced professionals who understand author branding and reader behavior."
                     },
                     {
                         title: "Marketing and Distribution Support",
-                        description: "Your website is designed to support book launches, email sign-ups, and promotional campaigns—helping you attract readers and grow your audience across platforms."
+                        description: "Your website is designed to support book launches, email sign-ups, and promotional campaigns - helping you attract readers and grow your audience across platforms."
                     }
                 ]}
             />
@@ -136,7 +136,7 @@ export default function page() {
                     highlight: "Website"
                 }}
                 description="Establish a professional online presence with Aero Publishing’s author website design services. We help authors create websites that showcase books, highlight achievements, and connect directly with readers.
-                Whether you’re just starting out or rebranding your author platform, our team delivers clean design, clear structure, and reliable functionality—so your website works for you, not against you.
+                Whether you’re just starting out or rebranding your author platform, our team delivers clean design, clear structure, and reliable functionality - so your website works for you, not against you.
                 "
                 imageSrc="/author-2.webp"
                 isReversed={true}

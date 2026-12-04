@@ -254,7 +254,7 @@ export default function ManuscriptForm() {
                         >
                             <section>
                                 <SectionHeading
-                                    step="01 — Author"
+                                    step="01 - Author"
                                     icon={User}
                                     title="Author details"
                                     subtitle="Tell us who we should contact about this submission."
@@ -281,7 +281,7 @@ export default function ManuscriptForm() {
 
                             <section>
                                 <SectionHeading
-                                    step="02 — Location"
+                                    step="02 - Location"
                                     icon={MapPin}
                                     title="Address"
                                     subtitle="Used for contracts and publishing correspondence."
@@ -325,7 +325,7 @@ export default function ManuscriptForm() {
 
                             <section>
                                 <SectionHeading
-                                    step="03 — Manuscript"
+                                    step="03 - Manuscript"
                                     icon={BookOpen}
                                     title="Book details"
                                     subtitle="A concise snapshot helps our editors prepare for review."
@@ -383,7 +383,7 @@ export default function ManuscriptForm() {
 
                             <section>
                                 <SectionHeading
-                                    step="04 — File"
+                                    step="04 - File"
                                     icon={Upload}
                                     title="Upload your manuscript"
                                     subtitle="Attach the latest draft. Maximum file size 15MB."

@@ -70,7 +70,7 @@ export default function page() {
         <main className="min-h-screen bg-white pb-20">
             <HeroSection
                 title="Book Editing"
-                description="Professional book editing tailored to your voice and genre. Our experienced editors refine structure, clarity, and flow—ensuring your manuscript is polished, publication-ready, and aligned with industry standards for both print and digital release."
+                description="Professional book editing tailored to your voice and genre. Our experienced editors refine structure, clarity, and flow - ensuring your manuscript is polished, publication-ready, and aligned with industry standards for both print and digital release."
             />
             <FeatureSection
                 subtitle="Book Editing Made Effortless:"
@@ -79,7 +79,7 @@ export default function page() {
                     highlight: "Expertise",
                     suffix: "and Editorial Precision"
                 }}
-                description={`Take control of your publishing journey with Aero Publishing’s professional book editing services. you’re preparing your first manuscript or refining a completed draft, our experienced editors work closely with you to strengthen clarity, structure, and flow—while preserving your unique voice.
+                description={`Take control of your publishing journey with Aero Publishing’s professional book editing services. you’re preparing your first manuscript or refining a completed draft, our experienced editors work closely with you to strengthen clarity, structure, and flow - while preserving your unique voice.
 
                 From developmental feedback to detailed line editing and final polish, we ensure your book meets industry standards and is ready for publication in both print and digital formats. Our streamlined process keeps you informed and involved at every stage, so your manuscript moves forward with confidence and care.                
                 `}
@@ -96,7 +96,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Editing"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused editing experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused editing experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/editing-3.webp'
             />
@@ -109,11 +109,11 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Editing Solution for Self-Publishing",
-                        description: "Our book editing services cover every stage of refinement—from structural feedback to detailed line edits and final proofreading. We streamline the process so you don’t need multiple vendors or confusing workflows to prepare your manuscript for publication."
+                        description: "Our book editing services cover every stage of refinement - from structural feedback to detailed line edits and final proofreading. We streamline the process so you don’t need multiple vendors or confusing workflows to prepare your manuscript for publication."
                     },
                     {
                         title: "Full Creative & Editorial Control",
-                        description: "You stay in control of your manuscript at every stage. Our editors collaborate with you to strengthen clarity, flow, and consistency while preserving your voice, vision, and authorial intent—no unwanted changes, no loss of ownership."
+                        description: "You stay in control of your manuscript at every stage. Our editors collaborate with you to strengthen clarity, flow, and consistency while preserving your voice, vision, and authorial intent - no unwanted changes, no loss of ownership."
                     },
                     {
                         title: "Keep 100% of Your Rights & Royalties",
@@ -138,9 +138,9 @@ export default function page() {
                     prefix: "Book Editing",
                     highlight: "Services"
                 }}
-                description={`Take full control of your publishing journey with Aero Publishing’s professional book editing solutions. Whether you’re preparing your first manuscript or refining a completed draft, our experienced editors help strengthen clarity, structure, and flow—while preserving your unique voice.
+                description={`Take full control of your publishing journey with Aero Publishing’s professional book editing solutions. Whether you’re preparing your first manuscript or refining a completed draft, our experienced editors help strengthen clarity, structure, and flow - while preserving your unique voice.
 
-                From initial manuscript review to final polish, we combine editorial expertise with a streamlined process to ensure your book is professional, polished, and publication-ready. With dedicated support at every step, we help you move forward confidently toward print and digital release—without sacrificing ownership or creative control.
+                From initial manuscript review to final polish, we combine editorial expertise with a streamlined process to ensure your book is professional, polished, and publication-ready. With dedicated support at every step, we help you move forward confidently toward print and digital release - without sacrificing ownership or creative control.
                 `}
                 imageSrc="/editing-2.webp"
                 isReversed={true}

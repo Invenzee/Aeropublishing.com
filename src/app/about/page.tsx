@@ -46,7 +46,7 @@ export default function About() {
         {
             icon: "/feature-icon-1.webp",
             title: "Professional Publishing Without Compromise",
-            description: "We deliver industry-standard publishing services without cutting corners. From manuscript preparation to final release, every step is handled with precision, care, and attention to detail—so your book meets professional publishing standards in both print and digital formats."
+            description: "We deliver industry-standard publishing services without cutting corners. From manuscript preparation to final release, every step is handled with precision, care, and attention to detail - so your book meets professional publishing standards in both print and digital formats."
         },
         {
             icon: "/feature-icon-2.webp",
@@ -56,7 +56,7 @@ export default function About() {
         {
             icon: "/feature-icon-3.webp",
             title: "Full Creative Control and 100% Royalties",
-            description: "You retain complete ownership of your work. Every creative decision remains yours, and you earn 100% of your royalties. Our role is to support, guide, and execute—not to take control of your intellectual property."
+            description: "You retain complete ownership of your work. Every creative decision remains yours, and you earn 100% of your royalties. Our role is to support, guide, and execute - not to take control of your intellectual property."
         },
         {
             icon: "/feature-icon-4.webp",
@@ -67,7 +67,7 @@ export default function About() {
 
     return (
         <main className="min-h-screen">
-            <HeroSection hasForm={false} title="About Us" description="Your story deserves more than just being written—it deserves to be seen, shared, and remembered. At Aero Publishing, we help authors bring their ideas to life and place them in the hands of readers worldwide with confidence and ease." />
+            <HeroSection hasForm={false} title="About Us" description="Your story deserves more than just being written - it deserves to be seen, shared, and remembered. At Aero Publishing, we help authors bring their ideas to life and place them in the hands of readers worldwide with confidence and ease." />
             <CounterSection />
             <MissionSection />
             <WhyAeroSection highlightTitle="Publishing" normalTitle="Your Book Should Be " boldTitle=" Simple, Transparent, and Author-First" features={features} description="" />

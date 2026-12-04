@@ -7,7 +7,7 @@ interface ButtonProps {
     children: ReactNode;
     onClick?: () => void;
     href?: string;
-    variant?: "primary" | "secondary";
+    variant?: "primary" | "secondary" | "christmas" | "christmasGreen";
     className?: string;
     font?: "syne" | "poppins" | "shaded";
     disabled?: boolean;
@@ -37,6 +37,18 @@ export default function Button({
         secondary: {
             baseColor: "#FE695B",
             fillerColor: "#3F3774",
+            baseTextColor: "#FFFFFF",
+            hoverTextColor: "#FFFFFF",
+        },
+        christmas: {
+            baseColor: "#C41E3A",
+            fillerColor: "#165B33",
+            baseTextColor: "#FFFFFF",
+            hoverTextColor: "#FFFFFF",
+        },
+        christmasGreen: {
+            baseColor: "#165B33",
+            fillerColor: "#C41E3A",
             baseTextColor: "#FFFFFF",
             hoverTextColor: "#FFFFFF",
         },

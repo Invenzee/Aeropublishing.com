@@ -7,7 +7,7 @@ export default function PhoneButtons({
   variant = "primary",
   className = "max-sm:text-[14px] max-sm:px-4",
 }: {
-  variant?: "primary" | "secondary";
+  variant?: "primary" | "secondary" | "christmas" | "christmasGreen";
   className?: string;
 }) {
   return (

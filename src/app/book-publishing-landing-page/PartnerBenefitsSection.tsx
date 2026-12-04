@@ -34,7 +34,7 @@ export default function PartnerBenefitsSection() {
                         </h2>
 
                         <p className="text-gray-700 font-poppins text-[15.5px] leading-relaxed mb-12 max-w-[600px]">
-                            We make publishing simple, structured, and results-driven. Our goal is to ensure your book is not only completed — but ready to perform in the real market.
+                            We make publishing simple, structured, and results-driven. Our goal is to ensure your book is not only completed - but ready to perform in the real market.
                         </p>
 
                         <div className="space-y-8">

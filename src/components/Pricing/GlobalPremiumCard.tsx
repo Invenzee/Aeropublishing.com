@@ -47,7 +47,7 @@ export default function GlobalPremiumCard() {
                 {/* Header Description */}
                 <div className="mb-8 pb-8 border-b border-gray-100">
                     <p className="text-brand-black text-sm leading-relaxed font-medium">
-                        All formats. All channels. All handled for you — publish and promote your book in 2 languages with 12 formats, expert editing, and global distribution.
+                        All formats. All channels. All handled for you - publish and promote your book in 2 languages with 12 formats, expert editing, and global distribution.
                     </p>
                 </div>
 

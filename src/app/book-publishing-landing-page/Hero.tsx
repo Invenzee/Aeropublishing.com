@@ -72,7 +72,7 @@ export default function Hero() {
                         </h1>
 
                         <p className="text-black font-poppins text-base leading-relaxed max-w-xl">
-                            OurYour story deserves more than just publication — it deserves to be presented the right way. At Aero Publishing, we combine your ideas with professional expertise into a polished, publish-ready book.
+                            OurYour story deserves more than just publication - it deserves to be presented the right way. At Aero Publishing, we combine your ideas with professional expertise into a polished, publish-ready book.
                         </p>
 
                         <div className="flex flex-wrap gap-4 pt-4">

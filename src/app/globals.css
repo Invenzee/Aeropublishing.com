@@ -146,7 +146,7 @@ h6 .font-shaded {
     transform: translate3d(0, 75%, 0);
   }
 }
-/* Standalone landing pages — Poppins for all text (beats global Syne headings + font-sans) */
+/* Standalone landing pages - Poppins for all text (beats global Syne headings + font-sans) */
 .lp-standalone {
   --font-sans: var(--font-poppins), Arial, Helvetica, sans-serif;
   font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
@@ -326,4 +326,99 @@ h6 .font-shaded {
 @keyframes aero-cover-glow {
   0%, 100% { box-shadow: 0 24px 48px rgba(63, 55, 116, 0.08), 0 0 0 0 rgba(254, 105, 91, 0); }
   50% { box-shadow: 0 24px 48px rgba(63, 55, 116, 0.1), 0 0 0 8px rgba(254, 105, 91, 0.16); }
+}
+
+/* Christmas campaign - header, hero, popup */
+.xmas-candy-bar {
+  height: 5px;
+  background: repeating-linear-gradient(
+    90deg,
+    #c41e3a 0 14px,
+    #fff8f0 14px 24px,
+    #165b33 24px 38px,
+    #fff8f0 38px 48px
+  );
+}
+
+.xmas-snow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.xmas-flake {
+  position: absolute;
+  top: -16px;
+  width: 8px;
+  height: 8px;
+  background: #ffffff;
+  border-radius: 50%;
+  opacity: 0.85;
+  animation-name: xmas-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
+}
+
+.xmas-flake:nth-child(3n) {
+  width: 5px;
+  height: 5px;
+  opacity: 0.5;
+}
+
+.xmas-flake:nth-child(4n) {
+  width: 11px;
+  height: 11px;
+  opacity: 0.95;
+}
+
+.xmas-flake:nth-child(5n) {
+  width: 6px;
+  height: 6px;
+  background: #f5d76e;
+  box-shadow: 0 0 10px rgba(245, 215, 110, 0.9);
+}
+
+@keyframes xmas-fall {
+  0% { transform: translate3d(0, -10px, 0) rotate(0deg); }
+  100% { transform: translate3d(40px, 110vh, 0) rotate(260deg); }
+}
+
+@keyframes xmas-swing {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+.xmas-swing {
+  transform-origin: top center;
+  animation: xmas-swing 3.8s ease-in-out infinite;
+}
+
+@keyframes xmas-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.xmas-float {
+  animation: xmas-float 4.6s ease-in-out infinite;
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+.xmas-twinkle {
+  animation: xmas-twinkle 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-flake,
+  .xmas-swing,
+  .xmas-float,
+  .xmas-twinkle {
+    animation: none;
+  }
 }

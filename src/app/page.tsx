@@ -17,7 +17,7 @@ import BlogSection from "@/components/Blog/BlogSection";
 export const metadata: Metadata = {
   title: "Publish Your Book with Aero Publishing – Ghostwriting, Editing & More",
   description:
-    "Turn your manuscript into a published book with Aero Publishing’s expert services—ghostwriting, editing, design, and global book marketing included.",
+    "Turn your manuscript into a published book with Aero Publishing’s expert services - ghostwriting, editing, design, and global book marketing included.",
 };
 
 const faqs = [
@@ -49,7 +49,7 @@ export default function Home() {
     {
       icon: "/feature-icon-1.webp",
       title: "Professional Publishing Without Compromise",
-      description: "We provide industry-standard publishing services from manuscript preparation to final release—handled with precision, care, and attention to detail for both print and digital formats."
+      description: "We provide industry-standard publishing services from manuscript preparation to final release - handled with precision, care, and attention to detail for both print and digital formats."
     },
     {
       icon: "/feature-icon-2.webp",
@@ -59,7 +59,7 @@ export default function Home() {
     {
       icon: "/feature-icon-3.webp",
       title: "Full Creative Control and 100% Royalties",
-      description: "You retain complete ownership of your work and receive 100% of your royalties. We support and guide the process—your intellectual property always remains yours."
+      description: "You retain complete ownership of your work and receive 100% of your royalties. We support and guide the process - your intellectual property always remains yours."
     },
     {
       icon: "/feature-icon-4.webp",

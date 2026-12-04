@@ -45,7 +45,7 @@ export default function page() {
         {
             icon: "/feature-icon-1.webp",
             title: "Print-Ready Interior formatting",
-            description: "We format your book interior for print with clean layouts, proper margins, and professional spacing—ensuring your book meets industry and printer requirements."
+            description: "We format your book interior for print with clean layouts, proper margins, and professional spacing - ensuring your book meets industry and printer requirements."
         },
         {
             icon: "/feature-icon-2.webp",
@@ -55,7 +55,7 @@ export default function page() {
         {
             icon: "/feature-icon-3.webp",
             title: "Typography & Layout Optimization",
-            description: "We refine typography, spacing, and layout elements to improve readability and visual consistency—creating a professional reading experience across all formats."
+            description: "We refine typography, spacing, and layout elements to improve readability and visual consistency - creating a professional reading experience across all formats."
         },
         {
             icon: "/feature-icon-4.webp",
@@ -78,7 +78,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Take full control of your publishing journey with Aero Publishing’s professional book formatting services. Whether you’re preparing your first book or refining a final manuscript, our team ensures your interior layout meets industry standards for both print and digital formats.
-                We combine technical precision with publishing expertise to deliver clean, readable, and professional layouts. From manuscript preparation to final files, our streamlined process ensures your book looks polished, consistent, and ready for distribution—without compromising ownership or creative control.
+                We combine technical precision with publishing expertise to deliver clean, readable, and professional layouts. From manuscript preparation to final files, our streamlined process ensures your book looks polished, consistent, and ready for distribution - without compromising ownership or creative control.
                 "
                 features={[
                     "7-Day Money Back Guarantee",
@@ -92,7 +92,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Formatting"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused formatting experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused formatting experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/book-formatting-3.webp'
             />
@@ -105,7 +105,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "Our formatting services integrate seamlessly with editing, publishing, and distribution—eliminating the need for multiple vendors or complex workflows."
+                        description: "Our formatting services integrate seamlessly with editing, publishing, and distribution - eliminating the need for multiple vendors or complex workflows."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -125,7 +125,7 @@ export default function page() {
                     },
                     {
                         title: "Marketing and Distribution Ready",
-                        description: "Your formatted files are prepared to support distribution and marketing—ensuring a smooth transition into the next stage of publishing."
+                        description: "Your formatted files are prepared to support distribution and marketing - ensuring a smooth transition into the next stage of publishing."
                     }
                 ]}
             />
@@ -135,7 +135,7 @@ export default function page() {
                     highlight: "Book"
                 }}
                 description="Prepare your manuscript for publication with Aero Publishing’s professional book formatting services. We help authors transform raw documents into clean, polished interiors that meet industry standards and platform guidelines.
-                Whether you’re publishing in print, digital, or both, our team ensures your book is formatted accurately and consistently—so it’s ready for readers, not revisions.
+                Whether you’re publishing in print, digital, or both, our team ensures your book is formatted accurately and consistently - so it’s ready for readers, not revisions.
                 "
                 imageSrc="/book-formatting-2.webp"
                 isReversed={true}

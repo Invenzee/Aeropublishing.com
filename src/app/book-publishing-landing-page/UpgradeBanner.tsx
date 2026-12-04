@@ -19,7 +19,7 @@ export default function UpgradeBanner() {
                     </h2>
 
                     <p className="text-gray-200 font-poppins text-[16px] leading-relaxed mb-8 max-w-[650px]">
-                        You’ve written your book — now it’s time to prepare it for readers. With the right editing, design, and publishing setup, your work becomes something readers trust and value.
+                        You’ve written your book - now it’s time to prepare it for readers. With the right editing, design, and publishing setup, your work becomes something readers trust and value.
                     </p>
 
                     {/* Buttons as requested */}

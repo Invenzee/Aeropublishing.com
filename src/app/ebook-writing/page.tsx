@@ -50,7 +50,7 @@ export default function page() {
         {
             icon: "/feature-icon-2.webp",
             title: "Professional Manuscript Writing",
-            description: "Our experienced writers craft engaging, original content in your preferred tone and style—designed to educate, inspire, or convert your audience."
+            description: "Our experienced writers craft engaging, original content in your preferred tone and style - designed to educate, inspire, or convert your audience."
         },
         {
             icon: "/feature-icon-3.webp",
@@ -60,7 +60,7 @@ export default function page() {
         {
             icon: "/feature-icon-4.webp",
             title: "Editing & Quality Review",
-            description: "Every manuscript undergoes thorough editing and quality checks for clarity, consistency, grammar, and originality—ensuring a polished final product."
+            description: "Every manuscript undergoes thorough editing and quality checks for clarity, consistency, grammar, and originality - ensuring a polished final product."
         }
     ];
 
@@ -78,7 +78,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="At Aero Publishing, we help you transform ideas into professionally written ebooks that inform, inspire, and sell. Whether you’re starting with a rough concept or a detailed outline, our expert writers combine creativity, research, and market insight to craft ebooks that resonate with readers and perform well across digital platforms.
-                From concept development to final manuscript delivery, every step is guided by publishing professionals—ensuring your ebook is polished, engaging, and ready for success in today’s competitive market."
+                From concept development to final manuscript delivery, every step is guided by publishing professionals - ensuring your ebook is polished, engaging, and ready for success in today’s competitive market."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & ISBN Certification",
@@ -91,7 +91,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Ebook Writing"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused publishing experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused publishing experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/ebook-writing-3.webp'
             />
@@ -104,7 +104,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Self-Publishing",
-                        description: "We manage every stage of the ebook writing process—from research and drafting to editing and final review—so you don’t have to juggle multiple freelancers or tools."
+                        description: "We manage every stage of the ebook writing process - from research and drafting to editing and final review - so you don’t have to juggle multiple freelancers or tools."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -112,11 +112,11 @@ export default function page() {
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Sales in Real Time",
-                        description: "Once published, your ebook is distributed to leading platforms like Amazon Kindle, Apple Books, Barnes & Noble, and more—while you retain full earnings."
+                        description: "Once published, your ebook is distributed to leading platforms like Amazon Kindle, Apple Books, Barnes & Noble, and more - while you retain full earnings."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
-                        description: "Our structured workflow allows us to deliver high-quality ebooks efficiently—helping you launch faster without compromising quality."
+                        description: "Our structured workflow allows us to deliver high-quality ebooks efficiently - helping you launch faster without compromising quality."
                     },
                     {
                         title: "Professional Quality, Backed by AI & Human Expertise",
@@ -134,7 +134,7 @@ export default function page() {
                     highlight: "Book"
                 }}
                 description="Take full control of your publishing journey with Aero Publishing’s ebook writing services. Whether you’re launching your first ebook or expanding your catalog, our experienced writers and editors work closely with you to produce compelling, well-structured content tailored to your audience.
-                From idea to final manuscript, we ensure your ebook is professionally written, market-ready, and aligned with your goals—while you remain in control every step of the way."
+                From idea to final manuscript, we ensure your ebook is professionally written, market-ready, and aligned with your goals - while you remain in control every step of the way."
                 imageSrc="/ebook-writing-2.webp"
                 isReversed={true}
                 subtitle=""

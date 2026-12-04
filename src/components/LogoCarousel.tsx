@@ -20,7 +20,7 @@ export default function LogoCarousel() {
                 <div className="absolute left-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-r from-[#F2F2F2] to-transparent z-10 pointer-events-none" />
                 <div className="absolute right-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-l from-[#F2F2F2] to-transparent z-10 pointer-events-none" />
 
-                {/* Mobile: static logos — no wide animated track */}
+                {/* Mobile: static logos - no wide animated track */}
                 <div className="sm:hidden flex flex-wrap items-center justify-center gap-6 px-4">
                     {logos.map((logo) => (
                         <div

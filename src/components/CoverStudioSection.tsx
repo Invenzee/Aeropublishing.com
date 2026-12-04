@@ -33,7 +33,7 @@ const COVER_PHASES = [
   "Composing the layout",
   "Setting the title",
   "Generating the image",
-  "Hold on — almost ready",
+  "Hold on - almost ready",
 ];
 
 const CARDS = [

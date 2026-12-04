@@ -51,7 +51,7 @@ export default function page() {
         {
             icon: "/feature-icon-2.webp",
             title: "In-Depth Research",
-            description: "Our writers conduct thorough research to ensure accuracy, credibility, and depth—especially for memoirs, business books, and non-fiction titles."
+            description: "Our writers conduct thorough research to ensure accuracy, credibility, and depth - especially for memoirs, business books, and non-fiction titles."
         },
         {
             icon: "/feature-icon-3.webp",
@@ -79,7 +79,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Take full control of your publishing journey with Aero Publishing’s all-in-one self-publishing platform. Whether you have a rough idea, an outline, or just a story to tell, our experienced ghostwriters work closely with you to craft a book that sounds authentically you.
-                We combine advanced publishing technology with professional writers, editors, and publishing specialists to deliver a manuscript that is polished, compelling, and market-ready—without giving up your rights or royalties. From concept to final draft, you’re supported every step of the way by a dedicated account manager."
+                We combine advanced publishing technology with professional writers, editors, and publishing specialists to deliver a manuscript that is polished, compelling, and market-ready - without giving up your rights or royalties. From concept to final draft, you’re supported every step of the way by a dedicated account manager."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & ISBN Certificate",
@@ -91,7 +91,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Ghostwriting"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused publishing experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused publishing experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/ghostwriting-3.webp'
             />
@@ -104,7 +104,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform For Seamless Self-Publishing",
-                        description: "Our comprehensive platform supports every stage of publishing—from writing and editing to formatting, printing, and distribution—so you never need multiple vendors."
+                        description: "Our comprehensive platform supports every stage of publishing - from writing and editing to formatting, printing, and distribution - so you never need multiple vendors."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -134,7 +134,7 @@ export default function page() {
                     highlight: "Book"
                 }}
                 description="Bring your story to life with confidence. Whether you’re writing a memoir, business book, fiction, or non-fiction, Aero Publishing transforms your ideas into a professionally written manuscript that reflects your voice, goals, and audience.
-                From early brainstorming to final revisions, everything is managed through one intuitive system—with expert guidance at every step."
+                From early brainstorming to final revisions, everything is managed through one intuitive system - with expert guidance at every step."
                 imageSrc="/ghostwriting-2.webp"
                 isReversed={true}
                 subtitle=""

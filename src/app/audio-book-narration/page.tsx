@@ -13,7 +13,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: "Audiobook Narration Services – Professional Voiceovers",
-    description: "Turn your book into a professional audiobook with expert narration, editing, and production—ready for platforms like Audible and beyond.",
+    description: "Turn your book into a professional audiobook with expert narration, editing, and production - ready for platforms like Audible and beyond.",
 }
 
 const faqs = [
@@ -55,7 +55,7 @@ export default function page() {
         {
             icon: "/feature-icon-3.webp",
             title: "Audio Editing & Mastering",
-            description: "We carefully edit and master your audiobook to ensure smooth pacing, clear narration, and consistent audio levels—delivering a polished final product ready for distribution."
+            description: "We carefully edit and master your audiobook to ensure smooth pacing, clear narration, and consistent audio levels - delivering a polished final product ready for distribution."
         },
         {
             icon: "/feature-icon-4.webp",
@@ -92,7 +92,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Audiobook Narration "
                 boldTitle='Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused audiobook experience—keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused audiobook experience - keeping you informed, in control, and confident at every stage while delivering professional results you can trust.'
                 features={features}
                 imageUrl='/audio-book-3.webp'
             />
@@ -105,7 +105,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Audiobook Solution",
-                        description: "We manage every stage of audiobook creation—from narration to final mastering—so you don’t need to coordinate multiple vendors or navigate complex technical requirements."
+                        description: "We manage every stage of audiobook creation - from narration to final mastering - so you don’t need to coordinate multiple vendors or navigate complex technical requirements."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -135,7 +135,7 @@ export default function page() {
                     highlight: "Book"
                 }}
                 description="Transform your book into a compelling listening experience with Aero Publishing’s audiobook narration services. We help authors connect with new audiences by producing high-quality audiobooks that are engaging, professional, and platform-ready.
-                Whether you’re expanding an existing title or launching an audiobook for the first time, our team provides expert guidance and reliable production—so your story is heard, not just read.
+                Whether you’re expanding an existing title or launching an audiobook for the first time, our team provides expert guidance and reliable production - so your story is heard, not just read.
                 "
                 imageSrc="/audio-book-2.webp"
                 isReversed={true}

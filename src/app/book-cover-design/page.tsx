@@ -46,7 +46,7 @@ export default function page() {
         {
             icon: "/feature-icon-1.webp",
             title: "Custom Front Cover Design",
-            description: "Each cover is designed from scratch to reflect your story, genre expectations, and target audience—ensuring originality and market relevance."
+            description: "Each cover is designed from scratch to reflect your story, genre expectations, and target audience - ensuring originality and market relevance."
         },
         {
             icon: "/feature-icon-2.webp",
@@ -80,7 +80,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Take full control of your publishing journey with Aero Publishing’s all-in-one author services. Whether you’re launching your first book or refreshing an existing title, our design-led approach blends creative expertise with market insight to ensure your cover is professional, compelling, and ready to compete.
-                From concept development to final production, we manage the entire process with precision—without taking ownership of your rights. Every design is crafted to meet platform standards and attract readers across print and digital marketplaces."
+                From concept development to final production, we manage the entire process with precision - without taking ownership of your rights. Every design is crafted to meet platform standards and attract readers across print and digital marketplaces."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & ISBN Assistance",
@@ -96,7 +96,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Cover Design"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused design experience—keeping you informed, in control, and confident at every stage.'
+                description='Publishing doesn’t need to be complicated. We offer a clear, honest, and author-focused design experience - keeping you informed, in control, and confident at every stage.'
                 features={features}
                 imageUrl='/business-2.webp'
                 noImageRadius
@@ -112,7 +112,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "Our comprehensive platform supports every stage of publishing—from cover design and formatting to distribution and marketing—so you don’t need multiple vendors or complicated workflows."
+                        description: "Our comprehensive platform supports every stage of publishing - from cover design and formatting to distribution and marketing - so you don’t need multiple vendors or complicated workflows."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -120,11 +120,11 @@ export default function page() {
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Sales in Real Time",
-                        description: "Your book is distributed through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more—while you maintain full ownership and transparency."
+                        description: "Your book is distributed through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more - while you maintain full ownership and transparency."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
-                        description: "Our proven workflows bring your book to market efficiently—often in weeks, not months."
+                        description: "Our proven workflows bring your book to market efficiently - often in weeks, not months."
                     },
                     {
                         title: "Professional Quality, Backed by AI & Human Expertise",
@@ -141,9 +141,9 @@ export default function page() {
                     prefix: "Book Cover Design Your",
                     highlight: "Book"
                 }}
-                description="Your book’s cover is the first impression readers see—and often the deciding factor in whether they click, browse, or buy.
-                At Aero Publishing, we design covers that don’t just look good—they sell. Our team combines creative design with genre research and marketplace trends to ensure your book stands out while meeting professional publishing standards.
-                Every project includes guided collaboration, revision rounds, and platform-ready delivery—so your book is polished, credible, and ready for readers."
+                description="Your book’s cover is the first impression readers see - and often the deciding factor in whether they click, browse, or buy.
+                At Aero Publishing, we design covers that don’t just look good - they sell. Our team combines creative design with genre research and marketplace trends to ensure your book stands out while meeting professional publishing standards.
+                Every project includes guided collaboration, revision rounds, and platform-ready delivery - so your book is polished, credible, and ready for readers."
                 imageSrc="/business-3.webp"
                 isReversed={true}
                 subtitle=""

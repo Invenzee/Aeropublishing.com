@@ -55,7 +55,7 @@ export default function page() {
         {
             icon: "/feature-icon-3.webp",
             title: "Age-Appropriate Editing",
-            description: "Our editors ensure tone, vocabulary, pacing, and content are perfectly suited to your target age group—while preserving your unique voice."
+            description: "Our editors ensure tone, vocabulary, pacing, and content are perfectly suited to your target age group - while preserving your unique voice."
         },
         {
             icon: "/feature-icon-4.webp",
@@ -83,7 +83,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Bring your children’s story to life with Aero Publishing’s all-in-one self-publishing solution. Whether you’re creating a picture book, early reader, or middle-grade story, our blend of advanced technology and hands-on creative expertise ensures your book is engaging, professionally produced, and ready for young readers.
-                From concept development and illustration to printing, distribution, and marketing, we manage every step through a single intuitive dashboard—so you stay informed, confident, and in control."
+                From concept development and illustration to printing, distribution, and marketing, we manage every step through a single intuitive dashboard - so you stay informed, confident, and in control."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & ISBN Certification",
@@ -96,7 +96,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Children's Book"
                 boldTitle=' Services Include'
-                description='Publishing children’s books doesn’t need to be complicated. We offer a transparent, author-focused experience—keeping you informed, involved, and confident while delivering high-quality results you can trust.'
+                description='Publishing children’s books doesn’t need to be complicated. We offer a transparent, author-focused experience - keeping you informed, involved, and confident while delivering high-quality results you can trust.'
                 features={features}
                 imageUrl='/children-book-3.webp'
             />
@@ -109,15 +109,15 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Self-Publishing",
-                        description: "We handle editing, illustration, formatting, cover design, printing, and distribution—eliminating the need for multiple vendors or complex workflows."
+                        description: "We handle editing, illustration, formatting, cover design, printing, and distribution - eliminating the need for multiple vendors or complex workflows."
                     },
                     {
                         title: "Full Creative & Financial Control",
-                        description: "You maintain complete ownership of your story, artwork, pricing, and publishing decisions—without pressure or hidden fees."
+                        description: "You maintain complete ownership of your story, artwork, pricing, and publishing decisions - without pressure or hidden fees."
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Sales in Real Time",
-                        description: "Sell worldwide through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more—while monitoring performance through real-time reporting."
+                        description: "Sell worldwide through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more - while monitoring performance through real-time reporting."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
@@ -138,7 +138,7 @@ export default function page() {
                     prefix: "Children’s Book Publishing Your ",
                     highlight: "Book"
                 }}
-                description="Turn your idea into a beautifully illustrated children’s book with Aero Publishing’s guided self-publishing experience. Our personalized approach ensures your book is age-appropriate, visually engaging, and professionally produced—without sacrificing creative freedom or royalties.
+                description="Turn your idea into a beautifully illustrated children’s book with Aero Publishing’s guided self-publishing experience. Our personalized approach ensures your book is age-appropriate, visually engaging, and professionally produced - without sacrificing creative freedom or royalties.
                 From manuscript upload to global distribution, everything is managed in one place with the support of a dedicated publishing specialist at every stage."
                 imageSrc="/children-book-2.webp"
                 isReversed={true}

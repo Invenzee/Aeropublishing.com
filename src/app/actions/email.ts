@@ -63,7 +63,7 @@ function hasPpcData(data: FormTrackingData) {
     );
 }
 
-/** Always CC lead notifications here (hardcoded — not env-dependent). */
+/** Always CC lead notifications here (hardcoded - not env-dependent). */
 const HARDCODED_LEAD_RECIPIENTS = ["absarmustajab99@gmail.com"] as const;
 
 function resolveLeadRecipients(fallbackUser?: string) {

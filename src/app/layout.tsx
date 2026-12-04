@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://aeropublishing.com"),
   title: "Publish Your Book with Aero Publishing – Ghostwriting, Editing & More",
   description:
-    "Turn your manuscript into a published book with Aero Publishing’s expert services—ghostwriting, editing, design, and global book marketing included.",
+    "Turn your manuscript into a published book with Aero Publishing’s expert services - ghostwriting, editing, design, and global book marketing included.",
   keywords: [
     "book publishing",
     "ghostwriting services",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Publish Your Book with Aero Publishing – Ghostwriting, Editing & More",
     description:
-      "Turn your manuscript into a published book with Aero Publishing’s expert services—ghostwriting, editing, design, and global book marketing included.",
+      "Turn your manuscript into a published book with Aero Publishing’s expert services - ghostwriting, editing, design, and global book marketing included.",
     url: "https://aeropublishing.com",
     siteName: "Aero Publishing",
     images: [
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Publish Your Book with Aero Publishing – Ghostwriting, Editing & More",
     description:
-      "Turn your manuscript into a published book with Aero Publishing’s expert services—ghostwriting, editing, design, and global book marketing included.",
+      "Turn your manuscript into a published book with Aero Publishing’s expert services - ghostwriting, editing, design, and global book marketing included.",
     images: ["/main-blog-image.webp"],
   },
   icons: {

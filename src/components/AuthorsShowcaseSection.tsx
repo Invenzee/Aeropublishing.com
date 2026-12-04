@@ -154,11 +154,11 @@ export default function AuthorsShowcaseSection({ showPortraits = true }: { showP
                     <span className="font-bold">With Their Books</span>
                 </h2>
                 <p className="text-black text-center font-poppins text-sm leading-relaxed max-w-4xl max-sm:text-[14px] mx-auto mt-4">
-                Authors trust Aero Publishing for clear, professional publishing support—helping books reach readers in the U.S. and worldwide.
+                Authors trust Aero Publishing for clear, professional publishing support - helping books reach readers in the U.S. and worldwide.
                 </p>
             </div>
 
-            {/* Mobile: stacked cards — no wide w-max rows */}
+            {/* Mobile: stacked cards - no wide w-max rows */}
             <div className="md:hidden px-6 space-y-4 pb-10">
                 {reviews.slice(0, 4).map((item, i) => (
                     <ReviewCard key={`mobile-${i}`} item={item} showPortraits={showPortraits} />

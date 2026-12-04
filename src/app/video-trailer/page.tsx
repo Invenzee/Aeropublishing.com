@@ -45,7 +45,7 @@ export default function page() {
         {
             icon: "/feature-icon-1.webp",
             title: "Script Development & Creative Storyboarding",
-            description: "We develop a compelling trailer script and visual storyboard that captures your book’s core theme, tone, and audience appeal—ensuring every second has purpose."
+            description: "We develop a compelling trailer script and visual storyboard that captures your book’s core theme, tone, and audience appeal - ensuring every second has purpose."
         },
         {
             icon: "/feature-icon-2.webp",
@@ -60,7 +60,7 @@ export default function page() {
         {
             icon: "/feature-icon-4.webp",
             title: "Social Media & Amazon-Optimized Formats",
-            description: "Your trailer is delivered in multiple formats optimized for Amazon listings, YouTube, Instagram, Facebook, TikTok, and author websites—ready to publish immediately."
+            description: "Your trailer is delivered in multiple formats optimized for Amazon listings, YouTube, Instagram, Facebook, TikTok, and author websites - ready to publish immediately."
         }
     ];
 
@@ -79,7 +79,7 @@ export default function page() {
                     suffix: "and Human Expertise"
                 }}
                 description="Bring your story to life with professionally crafted book video trailers designed to captivate readers and boost visibility. At Aero Publishing, we combine creative storytelling, advanced production tools, and human expertise to produce compelling trailers that showcase the heart of your book.
-                Whether you’re launching a new release or reviving an existing title, our team manages the entire process—from concept to final cut—so you can focus on being the author while we handle the visuals."
+                Whether you’re launching a new release or reviving an existing title, our team manages the entire process - from concept to final cut - so you can focus on being the author while we handle the visuals."
                 features={[
                     "7-Day Money-Back Guarantee",
                     "Copyright & Creative Ownership Secured",
@@ -91,7 +91,7 @@ export default function page() {
                 highlightTitle="What"
                 normalTitle=" Our Book Video Trailer"
                 boldTitle=' Services Include'
-                description='Publishing doesn’t need to be complicated. We offer a transparent, author-focused creative experience—keeping you informed, in control, and confident while delivering professional promotional assets you can trust.'
+                description='Publishing doesn’t need to be complicated. We offer a transparent, author-focused creative experience - keeping you informed, in control, and confident while delivering professional promotional assets you can trust.'
                 features={features}
                 imageUrl='/video-trailer-3.webp'
             />
@@ -104,7 +104,7 @@ export default function page() {
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "Our integrated publishing ecosystem connects video production, book marketing, and distribution—eliminating the need for multiple vendors or complicated workflows."
+                        description: "Our integrated publishing ecosystem connects video production, book marketing, and distribution - eliminating the need for multiple vendors or complicated workflows."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -112,7 +112,7 @@ export default function page() {
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Performance",
-                        description: "Your book trailer is designed for platforms like Amazon, social media, and author websites—helping drive engagement while you retain full earnings and rights."
+                        description: "Your book trailer is designed for platforms like Amazon, social media, and author websites - helping drive engagement while you retain full earnings and rights."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
@@ -124,7 +124,7 @@ export default function page() {
                     },
                     {
                         title: "Marketing & Distribution Ready",
-                        description: "Your trailer is optimized for Amazon listings, social media ads, websites, and email campaigns—so it works where readers actually discover books."
+                        description: "Your trailer is optimized for Amazon listings, social media ads, websites, and email campaigns - so it works where readers actually discover books."
                     }
                 ]}
             />
@@ -133,7 +133,7 @@ export default function page() {
                     prefix: "Video Trailer Your",
                     highlight: "Book"
                 }}
-                description="Create buzz before launch—or reignite interest after publication—with a professional book video trailer. Aero Publishing delivers cinematic visuals that highlight your story’s emotion, genre, and appeal.
+                description="Create buzz before launch - or reignite interest after publication - with a professional book video trailer. Aero Publishing delivers cinematic visuals that highlight your story’s emotion, genre, and appeal.
                 From scripting to final export, everything is handled through one intuitive process with a dedicated account manager guiding you at every step."
                 imageSrc="/video-trailer-2.webp"
                 isReversed={true}

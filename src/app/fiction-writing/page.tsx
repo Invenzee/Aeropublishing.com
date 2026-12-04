@@ -61,7 +61,7 @@ export default function page() {
         {
             icon: "/feature-icon-4.webp",
             title: "Genre-Specific Writing Expertise",
-            description: "Our writers specialize in multiple fiction genres—romance, fantasy, sci-fi, thrillers, mystery, and more—ensuring market-aligned storytelling."
+            description: "Our writers specialize in multiple fiction genres - romance, fantasy, sci-fi, thrillers, mystery, and more - ensuring market-aligned storytelling."
         }
     ];
 
@@ -79,7 +79,7 @@ export default function page() {
                     highlight: "Innovation",
                     suffix: "and Human Expertise"
                 }}
-                description="Bring your story to life with Aero Publishing’s end-to-end fiction writing solutions. Whether you’re developing your first novel or expanding an existing series, our experienced fiction writers, editors, and publishing specialists work closely with you to create compelling, market-ready stories—without compromising your creative vision.
+                description="Bring your story to life with Aero Publishing’s end-to-end fiction writing solutions. Whether you’re developing your first novel or expanding an existing series, our experienced fiction writers, editors, and publishing specialists work closely with you to create compelling, market-ready stories - without compromising your creative vision.
 From concept to final manuscript, we combine human storytelling expertise with modern publishing tools to ensure your book is polished, engaging, and ready for global readers."
                 features={[
                     "7-Day Money-Back Guarantee",
@@ -106,7 +106,7 @@ From concept to final manuscript, we combine human storytelling expertise with m
                 benefits={[
                     {
                         title: "All-in-One Platform for Seamless Publishing",
-                        description: "We handle writing, editing, formatting, cover design, printing, distribution, and marketing—so you don’t need multiple vendors."
+                        description: "We handle writing, editing, formatting, cover design, printing, distribution, and marketing - so you don’t need multiple vendors."
                     },
                     {
                         title: "Full Creative & Financial Control",
@@ -114,7 +114,7 @@ From concept to final manuscript, we combine human storytelling expertise with m
                     },
                     {
                         title: "Keep 100% of Your Royalties & Track Sales in Real Time",
-                        description: "Distribute globally through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more—while keeping full ownership."
+                        description: "Distribute globally through Amazon, Barnes & Noble, IngramSpark, Apple Books, and more - while keeping full ownership."
                     },
                     {
                         title: "Publish Faster with Our Streamlined Process",
@@ -135,7 +135,7 @@ From concept to final manuscript, we combine human storytelling expertise with m
                     prefix: "Fiction Writing Your",
                     highlight: "Book"
                 }}
-                description="Turn your ideas into a professionally written fiction book with Aero Publishing. We guide you through every step—from early brainstorming to a finished manuscript—ensuring your story is immersive, well-structured, and reader-ready.
+                description="Turn your ideas into a professionally written fiction book with Aero Publishing. We guide you through every step - from early brainstorming to a finished manuscript - ensuring your story is immersive, well-structured, and reader-ready.
                 Our collaborative process ensures your voice remains authentic while meeting modern fiction market expectations."
                 imageSrc="/fiction-writing-2.webp"
                 isReversed={true}

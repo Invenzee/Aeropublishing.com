@@ -15,20 +15,19 @@ export default function PromoPopup() {
     const router = useRouter();
 
     useEffect(() => {
-        // Show popup after 3 seconds (reduced from 8s for better UX)
         const timer = setTimeout(() => {
-            const hasSeenPopup = sessionStorage.getItem("hasSeenPromoPopup");
+            const hasSeenPopup = sessionStorage.getItem("hasSeenXmasPromoPopup");
             if (!hasSeenPopup) {
                 setIsOpen(true);
             }
-        }, 9000);
+        }, 4000);
 
         return () => clearTimeout(timer);
     }, []);
 
     const closePopup = () => {
         setIsOpen(false);
-        sessionStorage.setItem("hasSeenPromoPopup", "true");
+        sessionStorage.setItem("hasSeenXmasPromoPopup", "true");
     };
 
     const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -42,7 +41,7 @@ export default function PromoPopup() {
             phone: formData.get("phone"),
             genre: formData.get("genre"),
             pages: formData.get("pages"),
-            formType: "Promo Popup Form"
+            formType: "Christmas Promo Popup Form"
         };
 
         try {
@@ -71,7 +70,7 @@ export default function PromoPopup() {
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                         onClick={closePopup}
-                        className="absolute inset-0 bg-white/20 backdrop-blur-sm"
+                        className="absolute inset-0 bg-[#0F3D24]/40 backdrop-blur-sm"
                     />
 
                     {/* Popup Container */}
@@ -79,28 +78,47 @@ export default function PromoPopup() {
                         initial={{ scale: 0.9, opacity: 0, y: 20 }}
                         animate={{ scale: 1, opacity: 1, y: 0 }}
                         exit={{ scale: 0.9, opacity: 0, y: 20 }}
-                        className="relative w-full max-w-[900px] bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row min-h-[400px]"
+                        className="relative w-full max-w-[900px] bg-[#FFF8F0] rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row min-h-[400px] border border-[#C41E3A]/20"
                     >
+                        <div className="xmas-candy-bar absolute top-0 left-0 right-0 z-20" aria-hidden />
+
+                        <Image
+                            src="/christmas/holly.png"
+                            alt=""
+                            width={88}
+                            height={92}
+                            className="pointer-events-none absolute -top-3 -right-2 w-14 h-auto z-20 drop-shadow-md max-sm:w-11"
+                        />
+
                         {/* Left Side: Brand Promo with Image */}
-                        <div className="w-full md:w-[50%] bg-brand-primary text-white flex flex-col justify-between relative overflow-hidden max-sm:hidden">
-                            {/* OPTIMIZED: eager loading, fetchPriority="high", quality optimized for LCP */}
+                        <div className="w-full md:w-[50%] bg-[#165B33] text-white flex flex-col justify-between relative overflow-hidden max-sm:hidden min-h-[420px]">
                             <Image
-                                src="/popup-image.webp"
-                                alt="Book cover"
+                                src="/christmas/popup-scene.jpg"
+                                alt="Christmas book publishing offer"
                                 fill
-                                className="w-full h-full object-cover filter drop-shadow-2xl brightness-110"
+                                className="w-full h-full object-cover"
                                 sizes="(max-width: 768px) 400px, 450px"
-                                quality={65}
+                                quality={70}
                                 priority={true}
                                 fetchPriority="high"
                             />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0F3D24]/85 via-[#0F3D24]/10 to-transparent" />
+                            <div className="relative z-10 p-6">
+                                <div className="inline-flex flex-col items-start gap-1 rounded-2xl bg-[#C41E3A] text-white px-5 py-3 shadow-xl">
+                                    <span className="text-[11px] uppercase tracking-[0.2em] font-poppins">Christmas Sale</span>
+                                    <span className="text-4xl font-syne font-bold leading-none">60% OFF</span>
+                                </div>
+                            </div>
+                            <p className="relative z-10 p-6 pt-0 text-sm font-poppins text-white/95 max-w-[280px]">
+                                Publish your book this holiday season at our biggest discount of the year.
+                            </p>
                         </div>
 
                         {/* Right Side: Form */}
-                        <div className="w-full md:w-[50%] bg-brand-white p-4 md:p-10 text-black relative">
+                        <div className="w-full md:w-[50%] bg-[#FFF8F0] p-4 md:p-10 text-black relative">
                             <button
                                 onClick={closePopup}
-                                className="absolute top-4 right-4 text-black/50 hover:text-black transition-colors p-2 cursor-pointer z-10"
+                                className="absolute top-4 right-4 text-[#C41E3A]/70 hover:text-[#C41E3A] transition-colors p-2 cursor-pointer z-10"
                                 aria-label="Close popup"
                             >
                                 <X size={24} />
@@ -108,11 +126,18 @@ export default function PromoPopup() {
 
                             <div className="max-w-md mx-auto">
                                 <div className="mb-8">
-                                    <h3 className="text-2xl md:text-3xl font-syne font-bold mb-3">
-                                        Ready to Publish <span className="text-brand-secondary">Your Book?</span>
+                                    <div className="sm:hidden inline-flex items-center gap-2 rounded-full bg-[#C41E3A] text-white px-3 py-1 mb-3">
+                                        <span className="text-[10px] uppercase tracking-wide font-poppins">Christmas Sale</span>
+                                        <span className="text-xs font-bold text-[#F5D76E]">60% OFF</span>
+                                    </div>
+                                    <p className="text-[11px] uppercase tracking-[0.18em] text-[#C41E3A] font-poppins font-semibold mb-2">
+                                        Holiday Publishing Offer
+                                    </p>
+                                    <h3 className="text-2xl md:text-3xl font-syne font-bold mb-3 text-[#165B33]">
+                                        Ready to Publish <span className="text-[#C41E3A]">Your Book?</span>
                                     </h3>
                                     <p className="text-sm font-poppins text-black/60 leading-relaxed">
-                                        We help authors publish with confidence. Whether it's your first book or your next bestseller, we provide expert solutions tailored for success.
+                                        Claim <span className="font-semibold text-[#C41E3A]">60% OFF</span> this Christmas. Whether it&apos;s your first book or your next bestseller, our team will handle editing, design, and publishing for you.
                                     </p>
                                 </div>
 
@@ -122,7 +147,7 @@ export default function PromoPopup() {
                                         type="text"
                                         required
                                         placeholder="Your Full Name*"
-                                        className="w-full h-12 px-5 bg-white/5 border border-black/10 rounded-xl focus:outline-none focus:border-brand-secondary transition-all text-sm font-poppins"
+                                        className="w-full h-12 px-5 bg-white border border-[#C41E3A]/20 rounded-xl focus:outline-none focus:border-[#165B33] transition-all text-sm font-poppins"
                                         autoComplete="name"
                                     />
                                     <input
@@ -130,7 +155,7 @@ export default function PromoPopup() {
                                         type="email"
                                         required
                                         placeholder="Email Address*"
-                                        className="w-full h-12 px-5 bg-white/5 border border-black/10 rounded-xl focus:outline-none focus:border-brand-secondary transition-all text-sm font-poppins"
+                                        className="w-full h-12 px-5 bg-white border border-[#C41E3A]/20 rounded-xl focus:outline-none focus:border-[#165B33] transition-all text-sm font-poppins"
                                         autoComplete="email"
                                     />
                                     <input
@@ -138,7 +163,7 @@ export default function PromoPopup() {
                                         type="tel"
                                         required
                                         placeholder="Phone Number*"
-                                        className="w-full h-12 px-5 bg-white/5 border border-black/10 rounded-xl focus:outline-none focus:border-brand-secondary transition-all text-sm font-poppins"
+                                        className="w-full h-12 px-5 bg-white border border-[#C41E3A]/20 rounded-xl focus:outline-none focus:border-[#165B33] transition-all text-sm font-poppins"
                                         autoComplete="tel"
                                     />
                                     <div className="grid grid-cols-2 gap-4">
@@ -146,28 +171,28 @@ export default function PromoPopup() {
                                             name="genre"
                                             type="text"
                                             placeholder="Genre"
-                                            className="w-full h-12 px-5 bg-white/5 border border-black/10 rounded-xl focus:outline-none focus:border-brand-secondary transition-all text-sm font-poppins"
+                                            className="w-full h-12 px-5 bg-white border border-[#C41E3A]/20 rounded-xl focus:outline-none focus:border-[#165B33] transition-all text-sm font-poppins"
                                         />
                                         <input
                                             name="pages"
                                             type="number"
                                             placeholder="No. of Pages"
-                                            className="w-full h-12 px-5 bg-black/5 border border-black/10 rounded-xl focus:outline-none focus:border-brand-secondary transition-all text-sm font-poppins [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+                                            className="w-full h-12 px-5 bg-white border border-[#C41E3A]/20 rounded-xl focus:outline-none focus:border-[#165B33] transition-all text-sm font-poppins [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                         />
                                     </div>
 
                                     <div className="pt-4">
                                         <Button
-                                            variant="secondary"
-                                            className="!text-md !font-bold rounded-xl shadow-lg shadow-brand-secondary/20 group"
+                                            variant="christmas"
+                                            className="!text-md !font-bold rounded-xl shadow-lg shadow-[#C41E3A]/20 group"
                                             disabled={isSubmitting}
                                         >
-                                            {isSubmitting ? "Processing..." : "Get Started Now"}
+                                            {isSubmitting ? "Processing..." : "Claim 60% Off"}
                                         </Button>
                                     </div>
 
-                                    <p className="text-[10px] text-center text-white/30 font-poppins mt-4">
-                                        By clicking "Get Started Now", you agree to our Terms and Privacy Policy.
+                                    <p className="text-[10px] text-center text-black/40 font-poppins mt-4">
+                                        By clicking &quot;Claim 60% Off&quot;, you agree to our Terms and Privacy Policy.
                                     </p>
                                 </form>
                             </div>

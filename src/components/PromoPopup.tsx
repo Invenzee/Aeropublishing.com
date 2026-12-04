@@ -94,24 +94,24 @@ export default function PromoPopup() {
                         <div className="w-full md:w-[50%] bg-[#165B33] text-white flex flex-col justify-between relative overflow-hidden max-sm:hidden min-h-[420px]">
                             <Image
                                 src="/christmas/popup-scene.jpg"
-                                alt="Christmas book publishing offer"
+                                alt="Christmas book cover"
                                 fill
-                                className="w-full h-full object-cover"
+                                className="w-full h-full object-cover object-center"
                                 sizes="(max-width: 768px) 400px, 450px"
-                                quality={70}
+                                quality={80}
                                 priority={true}
                                 fetchPriority="high"
                             />
-                            <div className="absolute inset-0 bg-gradient-to-t from-[#0F3D24]/85 via-[#0F3D24]/10 to-transparent" />
-                            <div className="relative z-10 p-6">
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#3B0A12]/70 via-transparent to-black/10" />
+                            <div className="relative z-10 mt-auto p-6">
                                 <div className="inline-flex flex-col items-start gap-1 rounded-2xl bg-[#C41E3A] text-white px-5 py-3 shadow-xl">
                                     <span className="text-[11px] uppercase tracking-[0.2em] font-poppins">Christmas Sale</span>
                                     <span className="text-4xl font-syne font-bold leading-none">60% OFF</span>
                                 </div>
+                                <p className="mt-3 text-sm font-poppins text-white/95 max-w-[280px] drop-shadow">
+                                    Publish your book this holiday season at our biggest discount of the year.
+                                </p>
                             </div>
-                            <p className="relative z-10 p-6 pt-0 text-sm font-poppins text-white/95 max-w-[280px]">
-                                Publish your book this holiday season at our biggest discount of the year.
-                            </p>
                         </div>
 
                         {/* Right Side: Form */}
